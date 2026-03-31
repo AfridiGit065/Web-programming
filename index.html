@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="process.php" method="post">
+    Quantity: <input type="number" id="quantity"  name="quantity"><br>
+    Home Delivery: <input type="radio" name="r" id="hd" value="yes">Yes<input type="radio" value="no">No<br>
+    Address: <select id="address" name="address">
+        <option disabled selected hidden>Select City</option>
+        <option value="dhk">Dhaka</option>
+        <option value="ctg">Chittagong</option>
+    </select><br>
+    Tip: <input type="number" id="tip" name="tip"><br>
+    <button>Generate Bill</button>
+    </form>
+</body>
+
+</html>
